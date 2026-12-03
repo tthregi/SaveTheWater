@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="VízŐr – játékos és informatív vízvédelmi weboldal minden korosztálynak.">
+<title>SaveTheWater – Kihívás</title>
+<link rel="icon" type="image/png" href="images/raja.png">
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Lilita+One&family=Momo+Signature&family=Sacramento&display=swap" rel="stylesheet">
+<style>
+article.cycle-step,.task{box-shadow:0 0 .2rem #fff,0 0 .2rem #000,0 0 2rem #328bff,0 0 .8rem #00123a,0 0 2.8rem #17c9ff,inset 0 0 1.3rem #005499}
+body{background-image:url(images/matek.webp);background-size:cover;background-position:center;background-repeat:no-repeat;background-attachment:fixed;font-family:cursive}
+h2{font-family:"Sacramento",cursive;font-weight:400}
+h3,p{font-family:"Gochi Hand",cursive;font-weight:400}
+h1{font-family:"Momo Signature",cursive;font-weight:400}
+.task-text p{font-size:18px}
+li,label{font-family:"Gochi Hand",cursive;font-weight:400}
+</style>
+<script src="script.js" defer></script>
+</head>
+<body class="teen-page">
+<header class="site-header"><a class="brand" href="index.html"><img class="brand-mascot" src="images/raja.png" alt="VízŐr, a rája"><span>VÍZVÉDELEM<small>Minden csepp számít!</small></span></a><nav class="main-nav"><a href="index.html">Főoldal</a><a href="ovodasok.html">Óvodások</a><a href="kisiskolasok.html">Kisiskolások</a><a href="nagyobbak.html">Nagyobbak</a><a href="testneveles.html">🏃 Testnevelés</a><a href="kihivas.html" class="nav-challenge active">🏆 Kihívás</a></nav></header>
+<main>
+<section class="hero age-hero challenge-hero">
+ <div class="hero-content"><span class="eyebrow">SZÁMOLJ • GONDOLKODJ • VÉDD A VIZET</span><h1>Vízvédő<br><span>kihívás</span></h1><p>Hat feladat a víz világából: csöpögő csap, vízlábnyom, szivárgó csövek, szürkevíz, öntözés és fogmosás. Számold ki, mennyi víz múlhat egyetlen döntésen!</p><a class="button button-outline" href="#feladat-1">Kezdjük! ↓</a></div>
+ <div class="hero-symbol teen-symbol">🧮<span>💧</span></div>
+</section>
+
+<div class="score-bar"><span id="score-label">0 / 17 kész</span><div class="score-track"><div class="score-fill" id="score-fill"></div></div><span>🏆</span></div>
+
+<section class="section" style="margin-top:30px">
+ <div class="section-heading"><article class="cycle-step"><span class="eyebrow">TIPP</span><h2>Hogyan működik?</h2><p>Írd be a számolt eredményt, majd nyomd meg az „Ellenőrzöm” gombot. Ha elakadsz, a „Megoldás” gombbal lépésről lépésre megnézheted a levezetést. Tizedesvesszőt és pontot is használhatsz.</p></article></div>
+
+  <article class="task" id="feladat-1">
+   <div class="task-head"><span class="task-num">1</span><h2>A csepegő csap</h2><span class="badge">KÖZÖS MINTAFELADAT</span></div>
+   <div class="task-text"><p>Az iskola egyik mosdójában elromlott egy csaptelep, és egyenletesen csöpög: minden 2. másodpercben lehullik egy vízcsepp. Egy vízcsepp térfogata átlagosan 0,25 ml.</p></div>
+   <div class="qa" data-answer="10.8" data-tol="0.01">
+    <p class="qa-q">a) Hány liter víz folyik el így feleslegesen egyetlen nap (24 óra) alatt?</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> liter</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">24 óra = 86 400 s → 43 200 csepp/nap. 43 200 · 0,25 ml = 10 800 ml = <b>10,8 liter</b>.</div>
+   </div>
+   <div class="qa" data-answer="0.324" data-tol="0.0005">
+    <p class="qa-q">b) Hány köbméter (m³) víz vész kárba egy 30 napos hónap alatt?</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> m³</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">10,8 l · 30 = 324 l = <b>0,324 m³</b> (1 m³ = 1000 l).</div>
+   </div>
+   <div class="qa" data-answer="3745" data-tol="1">
+    <p class="qa-q">c) Mennyibe kerül ez a pazarlás az iskolának egy év (365 nap) alatt, ha a víz- és csatornadíj együttesen 950 Ft/m³?</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> Ft</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">10,8 l · 365 = 3942 l = 3,942 m³. 3,942 · 950 ≈ <b>3745 Ft</b>.</div>
+   </div>
+  </article>
+  <article class="task" id="feladat-2">
+   <div class="task-head"><span class="task-num">2</span><h2>A láthatatlan vízlábnyom</h2></div>
+   <div class="task-text"><p>Egyetlen farmernadrág előállításához kb. 8000 liter, 1 kg marhahúshoz 15 000 liter, egy csésze kávéhoz pedig 140 liter vízre van szükség (egy 250 g-os csomag kávéból kb. 35 csésze főzhető).</p></div>
+   <div class="qa" data-answer="43400" data-tol="1">
+    <p class="qa-q">a) Hány liter virtuális víz áll egyetlen hétvégi bevásárlás mögött, ha a kosárba 2 farmernadrág, 1,5 kg marhahús és 1 csomag (250 g) kávé kerül?</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> liter</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">Farmer: 2 · 8000 = 16 000 l. Marhahús: 1,5 · 15 000 = 22 500 l. Kávé: 35 · 140 = 4900 l. Összesen: <b>43 400 liter</b>.</div>
+   </div>
+   <div class="qa" data-answer="98" data-tol="0">
+    <p class="qa-q">b) Hány teljes napig tudná egy 4 fős család teljes háztartási vízigényét (átlagosan 110 liter/fő/nap) fedezni ez a vízmennyiség?</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> nap</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">Napi igény: 4 · 110 = 440 l. 43 400 : 440 ≈ 98,6 → <b>98 teljes nap</b>.</div>
+   </div>
+  </article>
+  <article class="task" id="feladat-3">
+   <div class="task-head"><span class="task-num">3</span><h2>Vízveszteség a mátészalkai ivóvízhálózatban</h2></div>
+   <div class="task-text"><p>Mátészalka és közvetlen vonzáskörzete ivóvízellátásában az elöregedett csőhálózat miatt a kutakból kitermelt víz 25%-a elszivárog, mire a fogyasztókhoz ér. A város lakossági, intézményi és ipari fogyasztása együttesen 72 000 m³ havonta.</p></div>
+   <div class="qa" data-answer="96000" data-tol="1">
+    <p class="qa-q">a) Mennyi vizet kell összesen kitermelni a vízmű kutjaiból havonta (m³)?</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> m³</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">A kitermelt víz 75%-a jut el a fogyasztókhoz: 72 000 : 0,75 = <b>96 000 m³</b>.</div>
+   </div>
+   <div class="qa" data-answer="24000" data-tol="1">
+    <p class="qa-q">a) Hány köbméter víz szivárog el a földbe egyetlen hónap alatt?</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> m³</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">96 000 − 72 000 = <b>24 000 m³</b> (ez a kitermelt víz 25%-a).</div>
+   </div>
+   <div class="qa" data-answer="16.7" data-tol="0.1">
+    <p class="qa-q">b) A rekonstrukció után a veszteség 10%-ra csökken. Hány százalékkal csökken a kitermelt víz mennyisége? (egy tizedesjegyre)</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> %</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">Új kitermelés: 72 000 : 0,9 = 80 000 m³. Csökkenés: (96 000 − 80 000) : 96 000 ≈ 0,1667 → <b>16,7%</b>.</div>
+   </div>
+  </article>
+  <article class="task" id="feladat-4">
+   <div class="task-head"><span class="task-num">4</span><h2>Ivóvízzel öblítünk? A szürkevíz hasznosítása</h2></div>
+   <div class="task-text"><p>Egy 4 fős családban minden családtag naponta átlagosan 5 alkalommal használja a mosdót. A családnál egy régi, egygombos WC-tartály működik, amely öblítésenként 9 liter ivóvizet használ el. A család teljes napi vízfogyasztása 440 liter (110 liter/fő/nap).</p><p>A család korszerűsít: kétgombos, víztakarékos tartály (átlagosan 4,5 liter/öblítés), majd szürkevíz-visszaforgató rendszer, amellyel az öblítéshez szükséges ivóvíz 80%-a kiváltható szürkevízzel.</p></div>
+   <div class="qa" data-answer="5400" data-tol="1">
+    <p class="qa-q">a) Hány liter ivóvizet húz le a család WC-öblítésre egy 30 napos hónap alatt?</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> liter</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">Öblítések naponta: 4 · 5 = 20. Napi víz: 20 · 9 = 180 l. Havonta: 180 · 30 = <b>5400 l</b>.</div>
+   </div>
+   <div class="qa" data-answer="5.4" data-tol="0.001">
+    <p class="qa-q">a) Ez hány köbméter (m³)?</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> m³</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">5400 l = <b>5,4 m³</b>.</div>
+   </div>
+   <div class="qa" data-answer="40.9" data-tol="0.1">
+    <p class="qa-q">b) A teljes napi vízfogyasztás hány százalékát teszi ki a WC-öblítés? (egy tizedesjegyre)</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> %</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">180 : 440 ≈ 0,4091 → <b>40,9%</b>.</div>
+   </div>
+   <div class="qa" data-answer="540" data-tol="1">
+    <p class="qa-q">c) Hány liter ivóvizet fogyaszt a család WC-öblítésre egy 30 napos hónap alatt a teljes átalakítás után?</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> liter</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">Új napi víz: 20 · 4,5 = 90 l. Ebből ivóvíz: 20% → 18 l/nap. Havonta: 18 · 30 = <b>540 l</b>.</div>
+   </div>
+   <div class="qa" data-answer="90" data-tol="0.1">
+    <p class="qa-q">c) Hány százalékkal csökkent ez az eredeti, régi tartályos állapothoz képest?</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> %</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">(5400 − 540) : 5400 = 0,9 → <b>90%</b>-os csökkenés.</div>
+   </div>
+  </article>
+  <article class="task" id="feladat-5">
+   <div class="task-head"><span class="task-num">5</span><h2>Hagyományos vs. csepegtető öntözés</h2><span class="badge">RÁADÁS FELADAT</span></div>
+   <div class="task-text"><p>Egy kertészetben egy 1200 m²-es fóliasátor öntözésére hagyományos szórófejes rendszert használnak, amely négyzetméterenként és alkalmanként 12 liter vizet juttat ki. A nyári aszály idején hetente 4 alkalommal öntöznek.</p></div>
+   <div class="qa" data-answer="230.4" data-tol="0.05">
+    <p class="qa-q">a) Hány köbméter vizet használnak el egy 4 hetes hónap alatt?</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> m³</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">Egy öntözés: 1200 · 12 = 14 400 l. Alkalmak: 4 · 4 = 16. Összesen: 14 400 · 16 = 230 400 l = <b>230,4 m³</b>.</div>
+   </div>
+   <div class="qa" data-answer="96768" data-tol="1">
+    <p class="qa-q">b) Csepegtető öntözésre váltanak, amellyel 42%-os vízmegtakarítás érhető el. Hány litert takarítanak meg egyetlen hónap alatt?</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> liter</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">230 400 l · 0,42 = <b>96 768 l</b>.</div>
+   </div>
+  </article>
+  <article class="task" id="feladat-6">
+   <div class="task-head"><span class="task-num">6</span><h2>A fogmosás</h2><span class="badge">SZÁZALÉKSZÁMÍTÁS</span></div>
+   <div class="task-text"><p>Ha fogmosás közben végig nyitva hagyod a csapot (kb. 2 percig), nagyjából 18 liter víz folyik el. Ha csak az öblítéshez nyitod meg, mindössze 1,5 liter fogy.</p></div>
+   <div class="qa" data-answer="33" data-tol="0.01">
+    <p class="qa-q">a) Hány liter vizet spórolsz meg egyetlen napon (reggeli és esti fogmosással), ha elzárod a csapot?</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> liter</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">Egy fogmosásnál: 18 − 1,5 = 16,5 l. Naponta kétszer: 2 · 16,5 = <b>33 l</b>.</div>
+   </div>
+   <div class="qa" data-answer="91.7" data-tol="0.1">
+    <p class="qa-q">b) Hány százalékkal kevesebb vizet használsz így el? (egy tizedesjegyre)</p>
+    <div class="qa-row"><label><input type="text" inputmode="decimal" autocomplete="off" aria-label="Válasz"> %</label><button type="button" class="btn-check">Ellenőrzöm</button><button type="button" class="btn-solve">Megoldás</button></div>
+    <p class="qa-fb" aria-live="polite"></p>
+    <div class="solution hidden">16,5 : 18 ≈ 0,9167 → <b>91,7%</b>-kal kevesebb.</div>
+   </div>
+  </article>
+
+  <div class="finish"><img src="images/raja.png" style="height: 50px; width: 50px; float: left;" alt="" srcset=""><h2>Gratulálunk!</h2><p id="finish-msg">Oldd meg mind a 17 kérdést, és te leszel az osztály VízŐre!</p><a class="button button-primary" href="index.html#galeria">Nézd meg a témahét fotóit →</a></div>
+</section>
+
+</main>
+<footer class="footer"><a href="index.html">← Vissza a főoldalra</a><span>VízVédelem • A fenntartható jövőért</span></footer>
+</body>
+</html>
